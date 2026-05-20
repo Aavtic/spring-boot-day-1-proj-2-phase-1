@@ -4,7 +4,7 @@ A minimal, object-oriented Java application designed to handle user profiles and
 
 ---
 
-## 🚀 Features
+## Features
 
 *   **User Management:** Create and manage unique user profiles with ID, name, and email.
 *   **Ticket Tracking:** Link support tickets directly to specific users.
@@ -13,7 +13,7 @@ A minimal, object-oriented Java application designed to handle user profiles and
 
 ---
 
-## 🛠️ Project Structure
+## Project Structure
 
 The core logic resides under the `com.day2.proj2phase1` package:
 *   `App.java` - The main entry point demonstrating system execution.
@@ -22,7 +22,7 @@ The core logic resides under the `com.day2.proj2phase1` package:
 
 ---
 
-## 💻 Usage Example
+## Usage Example
 
 The application instantiates users and links them to tickets like this:
 
